@@ -1,0 +1,40 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Halda · compra en sesion</title>
+<style>
+ body{margin:0;padding:24px 28px;background:#0d1117;color:#e6edf3;font-family:system-ui,Segoe UI,Roboto,sans-serif}
+ h1{font-size:20px;margin:0 0 3px} .sub{color:#8b949e;font-size:12px;margin-bottom:18px}
+ .kpi{display:flex;gap:9px;margin-bottom:20px} .k{flex:1;background:#161b22;border:1px solid #30363d;border-radius:9px;padding:10px 12px}
+ .k .x{font-size:20px;font-weight:700;color:#58a6ff} .k .l{font-size:10px;color:#8b949e}
+ .cols{display:flex;gap:22px} .c1{flex:1.15} .c2{flex:1}
+ .sec{font-size:10.5px;color:#8b949e;text-transform:uppercase;letter-spacing:.6px;margin:0 0 7px}
+ table{width:100%;border-collapse:collapse;font-size:11.5px;background:#161b22;border:1px solid #30363d;border-radius:8px;overflow:hidden;margin-bottom:16px}
+ th{text-align:left;padding:5px 8px;background:#1c2128;color:#8b949e;font-size:10px;text-transform:uppercase}
+ td{padding:5px 8px;border-top:1px solid #21262d}
+ .r{display:flex;align-items:center;gap:8px;margin-bottom:4px;font-size:11.5px}
+ .n{width:150px;color:#c9d1d9} .bw{flex:1;background:#161b22;border-radius:4px;height:14px}
+ .b{height:100%;background:#3fb950;border-radius:4px} .v{width:58px;text-align:right;color:#8b949e}
+ .foot{color:#6e7681;font-size:10.5px;margin-top:10px}
+</style>
+<h1>Halda · ¿esta sesión terminará en compra?</h1>
+<div class="sub">UCI Online Shoppers Intention · 12 330 sesiones · boosting · split estratificado 80/20 · semilla 42</div>
+<div class="kpi">
+ <div class="k"><div class="x">12,330</div><div class="l">sesiones</div></div>
+ <div class="k"><div class="x">15.5%</div><div class="l">compran (test)</div></div>
+ <div class="k"><div class="x">0.718</div><div class="l">PR-AUC (suelo 0.40)</div></div>
+ <div class="k"><div class="x">0.925</div><div class="l">ROC-AUC</div></div>
+ <div class="k"><div class="x">4.85x</div><div class="l">lift decil top</div></div>
+</div>
+<div class="cols">
+ <div class="c1">
+  <div class="sec">Curva precision-recall (azul) vs prevalencia (naranja)</div>
+  <svg viewBox='0 0 560 240' width='100%' height='240'><line x1='34' y1='206' x2='526' y2='206' stroke='#30363d'/><line x1='34' y1='34' x2='34' y2='206' stroke='#30363d'/><line x1='34' y1='179' x2='448' y2='179' stroke='#f0883e' stroke-dasharray='5 4' stroke-width='1.5'/><polyline points='448,179 448,179 448,179 448,179 448,178 448,178 448,178 448,178 448,178 448,177 448,177 448,177 448,177 448,176 448,176 448,176 448,176 448,176 448,175 448,175 448,175 448,174 448,174 448,174 448,174 448,173 448,173 448,173 448,172 448,172 448,172 448,172 448,171 448,171 448,171 448,170 448,170 448,170 448,169 448,169 448,168 448,168 448,168 448,167 448,167 448,166 448,166 448,166 448,165 448,165 448,164 448,164 448,163 448,163 448,162 448,162 448,161 448,161 448,160 448,160 448,159 448,158 446,158 446,157 446,157 446,156 445,155 445,155 444,154 443,154 443,153 440,152 438,152 437,151 436,150 436,150 436,149 436,148 434,147 434,146 432,145 426,145 426,144 425,143 425,142 422,141 421,140 418,140 415,139 414,138 412,137 410,136 408,135 405,134 401,133 399,131 398,130 397,128 397,126 397,125 394,123 391,122 388,120 382,119 380,117 375,116 371,114 365,113 362,111 356,110 348,109 341,108 336,105 331,104 329,100 320,99 316,96 311,93 308,89 298,87 287,87 276,85 268,83 255,82 245,79 233,78 224,75 215,71 202,69 189,67 174,66 164,61 152,55 134,57 121,51 102,53 86,50 72,39 52,44 34,34' fill='none' stroke='#58a6ff' stroke-width='2.2'/><text x='554' y='220' font-size='9' fill='#6e7681' text-anchor='end'>recall</text><text x='28' y='26' font-size='9' fill='#6e7681' text-anchor='start'>precision</text></svg>
+  <table><tr><th>umbral</th><th>precision</th><th>recall</th><th>predice</th><th>TP</th><th>FP</th></tr><tr><td>0.30</td><td>62%</td><td>70%</td><td>437</td><td>269</td><td>168</td></tr><tr><td>0.50</td><td>70%</td><td>60%</td><td>328</td><td>230</td><td>98</td></tr><tr><td>0.70</td><td>80%</td><td>42%</td><td>200</td><td>159</td><td>41</td></tr><tr><td>0.80</td><td>83%</td><td>32%</td><td>145</td><td>121</td><td>24</td></tr></table>
+ </div>
+ <div class="c2">
+  <div class="sec">Importancia por permutacion (PR-AUC)</div>
+  <div class='r'><div class='n'>PageValues</div><div class='bw'><div class='b' style='width:100%'></div></div><div class='v'>+0.5119</div></div><div class='r'><div class='n'>Month</div><div class='bw'><div class='b' style='width:12%'></div></div><div class='v'>+0.0624</div></div><div class='r'><div class='n'>ExitRates</div><div class='bw'><div class='b' style='width:8%'></div></div><div class='v'>+0.0387</div></div><div class='r'><div class='n'>ProductRelated</div><div class='bw'><div class='b' style='width:5%'></div></div><div class='v'>+0.0259</div></div><div class='r'><div class='n'>Administrative</div><div class='bw'><div class='b' style='width:5%'></div></div><div class='v'>+0.0231</div></div><div class='r'><div class='n'>BounceRates</div><div class='bw'><div class='b' style='width:4%'></div></div><div class='v'>+0.0202</div></div><div class='r'><div class='n'>ProductRelated_Duration</div><div class='bw'><div class='b' style='width:2%'></div></div><div class='v'>+0.0116</div></div><div class='r'><div class='n'>VisitorType</div><div class='bw'><div class='b' style='width:2%'></div></div><div class='v'>+0.0083</div></div>
+  <div class="sec" style="margin-top:14px">Ablacion</div>
+  <table><tr><th>variante</th><th>PR-AUC</th><th>ROC</th></tr><tr><td>todas las columnas</td><td>0.7178</td><td>0.926</td></tr><tr><td>SOLO PageValues</td><td>0.5654</td><td>0.845</td></tr><tr><td>SIN PageValues</td><td>0.3489</td><td>0.759</td></tr><tr><td>todas, sin duplicados</td><td>0.7345</td><td>0.929</td></tr></table>
+ </div>
+</div>
+<div class="foot">Fuente: UCI ML Repository · dataset 468 · Halda 17-dic-2026 · pre-registro en PROBLEMA.md</div>
+</html>

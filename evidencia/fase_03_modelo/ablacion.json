@@ -1,0 +1,26 @@
+[
+  {
+    "etiqueta": "todas las columnas",
+    "n": 12330,
+    "pr_auc": 0.7178,
+    "roc_auc": 0.926
+  },
+  {
+    "etiqueta": "SOLO PageValues",
+    "n": 12330,
+    "pr_auc": 0.5654,
+    "roc_auc": 0.845
+  },
+  {
+    "etiqueta": "SIN PageValues",
+    "n": 12330,
+    "pr_auc": 0.3489,
+    "roc_auc": 0.759
+  },
+  {
+    "etiqueta": "todas, sin duplicados",
+    "n": 12205,
+    "pr_auc": 0.7345,
+    "roc_auc": 0.929
+  }
+]

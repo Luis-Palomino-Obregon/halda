@@ -1,0 +1,73 @@
+{
+  "n": 12330,
+  "test": 2466,
+  "prevalencia_test": 0.1549,
+  "prevalencia": {
+    "pr_auc": 0.1549,
+    "nota": "prediccion constante = prevalencia"
+  },
+  "logistica": {
+    "pr_auc": 0.6258,
+    "roc_auc": 0.896,
+    "recall_a_precision_50": 0.757,
+    "lift_decil_top": 4.49,
+    "brier": 0.1242,
+    "matriz": {
+      "tn": 1811,
+      "fp": 273,
+      "fn": 96,
+      "tp": 286
+    },
+    "accuracy": 0.85
+  },
+  "boosting": {
+    "pr_auc": 0.7181,
+    "roc_auc": 0.925,
+    "recall_a_precision_50": 0.819,
+    "lift_decil_top": 4.85,
+    "brier": 0.0753,
+    "matriz": {
+      "tn": 1989,
+      "fp": 95,
+      "fn": 155,
+      "tp": 227
+    },
+    "accuracy": 0.899
+  },
+  "importancia": [
+    [
+      "PageValues",
+      0.5119
+    ],
+    [
+      "Month",
+      0.0624
+    ],
+    [
+      "ExitRates",
+      0.0387
+    ],
+    [
+      "ProductRelated",
+      0.0259
+    ],
+    [
+      "Administrative",
+      0.0231
+    ],
+    [
+      "BounceRates",
+      0.0202
+    ],
+    [
+      "ProductRelated_Duration",
+      0.0116
+    ],
+    [
+      "VisitorType",
+      0.0083
+    ]
+  ],
+  "semilla": 42,
+  "split": "estratificado 80/20"
+}

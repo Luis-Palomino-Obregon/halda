@@ -1,0 +1,5 @@
+ABLACION (test 20%, semilla 42)
+  todas las columnas                 PR-AUC 0.7178  ROC 0.926
+  SOLO PageValues                    PR-AUC 0.5654  ROC 0.845
+  SIN PageValues                     PR-AUC 0.3489  ROC 0.759
+  todas, sin duplicados              PR-AUC 0.7345  ROC 0.929
