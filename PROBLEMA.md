@@ -1,6 +1,6 @@
 # Halda · Fase 1 · Definición del problema y la métrica (pre-registro)
 
-**17 de diciembre de 2026 · escrito ANTES de entrenar ningún modelo.**
+**16 de diciembre de 2026 · escrito ANTES de entrenar ningún modelo.**
 
 ## 1 · Pregunta
 

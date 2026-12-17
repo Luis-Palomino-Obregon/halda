@@ -1,5 +1,5 @@
 # Halda · ¿Esta sesión terminará en compra?
-### Informe de resultados · 17 de diciembre de 2026
+### Informe de resultados · 16 de diciembre de 2026
 
 **Datos:** UCI «Online Shoppers Purchasing Intention» (dataset 468) — **12 330 sesiones**, 18 columnas.
 **Objetivo:** `Revenue` (compra) — **15,5 % positivos**.

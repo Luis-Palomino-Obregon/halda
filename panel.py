@@ -107,7 +107,7 @@ html = f"""<!doctype html><html lang="es"><meta charset="utf-8"><title>Halda · 
   <table><tr><th>variante</th><th>PR-AUC</th><th>ROC</th></tr>{ab}</table>
  </div>
 </div>
-<div class="foot">Fuente: UCI ML Repository · dataset 468 · Halda 17-dic-2026 · pre-registro en PROBLEMA.md</div>
+<div class="foot">Fuente: UCI ML Repository · dataset 468 · Halda 16-dic-2026 · pre-registro en PROBLEMA.md</div>
 </html>"""
 
 (BASE / "panel.html").write_text(html, encoding="utf-8")
