@@ -4,7 +4,7 @@
 **evaluación honesta**: métrica y umbrales **pre-registrados antes de entrenar**, línea base
 obligatoria y ablación para saber dónde está la señal.
 
-**Panel:** https://clemyaop.github.io/halda/
+**Panel:** https://luis-palomino-obregon.github.io/halda/
 
 ## Resultado
 
